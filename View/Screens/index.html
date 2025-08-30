@@ -1,0 +1,58 @@
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Productos</title>
+        <link rel="stylesheet" href="../styles/index.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    </head>
+    <body>
+        <div id="navbar"></div>
+        <h1>Productos</h1>
+
+        <div class="compra-container">
+            <div id="products-container" class="cards-container">
+                <!-- Las tarjetas se agregarán aquí desde JS -->
+            </div>
+            <div class="summary-container">
+                <h1 class="titulo">Resumen de pedido</h1>
+                <span class="subtitulo">Las compras que superen los $100.00 tendrán un descuento del 10%.</span>
+
+                <div id="cart-summary">
+                    <!-- Resumen del pedido se generará aquí -->
+                </div>
+                <div class="total-container">
+                    <div class="total">
+                        <div style="width: 100%;"><h2>Subtotal:</h2></div>
+                        <div style="width: 100%;"><p >$0.00</p></div>
+                    </div>
+                    <div class="Total">
+                        <div style="width: 100%;"><h2>Descuento:</h2></div>
+                        <div style="width: 100%;"><p >$0.00</p></div>
+                    </div>
+                    <div class="Total">
+                        <div style="width: 100%;"><h2>IVA (12%):</h2></div>
+                        <div style="width: 100%;"><p >$0.00</p></div>
+                    </div>
+                    <div class="total">
+                        <div style="width: 100%;"><h2>Total:</h2></div>
+                        <div style="width: 100%;"><p >$0.00</p></div>
+                    </div>
+                    <div class="checkout-button">
+                        <button class="btn-checkout" id="btn-checkout"> Ir a Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </body>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script  type="module" src="../js/listProducts.js"></script>
+    <script>
+        fetch('./components/navBar.html')
+            .then(response => response.text())
+            .then(html => {
+                document.getElementById('navbar').innerHTML = html;
+            });
+    </script>
+</html>

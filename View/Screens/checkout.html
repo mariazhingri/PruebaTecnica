@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="../styles/checkout.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>Listado de Productos</title>
+    </head>
+
+    <body>
+        <div id="navbar"></div>
+            <div>
+                <button class="btn-atras" id="btn-atras">Atras</button>
+            </div>
+        <div class="checkout-container">
+            <div class="div">
+                <h1>Checkout</h1>
+                <div>
+                    <h2>Datos Clientes</h2>
+                    <form id="customer-form">
+                        <input type="text" placeholder="Nombre" id="customer-name" required />
+                        <span id="error-name" class="error-message"></span>
+                        <input type="email" placeholder="Email" id="customer-email" required />
+                        <span id="error-email" class="error-message"></span>
+                        <input type="number" placeholder="Teléfono" id="customer-phone" required />
+                        <span id="error-phone" class="error-message"></span>
+                        <input type="text" placeholder="Dirección" id="customer-address" required />
+                        <span id="error-address" class="error-message"></span>
+                        <button type="button" id="add-client-button">Guardar y Comprar</button>
+                    </form>
+                </div>
+            </div>
+            <div class="div">
+                <h2 class="resumen-titulo">Resumen de la Compra</h2>
+                <div id="cart-summary">
+                    <div class="cart-item">
+                        <p>Subtotal</p> 
+                        <span id="cart-subtotal">0.00</span>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="cart-item">
+                        <p>Total</p> 
+                        <span id="cart-total">0.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script type="module" src="../js/checkout.js"></script>
+    <script>
+        fetch('./components/navbar.html')
+            .then(response => response.text())
+            .then(html => {
+                document.getElementById('navbar').innerHTML = html;
+            });
+    </script>
+</html>

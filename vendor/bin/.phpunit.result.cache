@@ -1,0 +1,1 @@
+C:37:"PHPUnit\Runner\DefaultTestResultCache":278:{a:2:{s:7:"defects";a:1:{s:43:"OrdersModelTest::testAddOrdersWithValidData";i:4;}s:5:"times";a:3:{s:43:"OrdersModelTest::testListOrdersReturnsArray";d:0.019;s:45:"OrdersModelTest::testAddOrdersWithInvalidData";d:0.027;s:43:"OrdersModelTest::testAddOrdersWithValidData";d:0.023;}}}

@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+.checkout-container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+.btn-atras {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 10px 20px;
+    width: 120px; /* un poco más ancho para que el texto respire */
+    border: none;
+    border-radius: 8px;
+    background-color: #2f6335;
+    color: #fff;
+    font-weight: 500;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-atras:hover {
+    background-color: #3a7d44;
+    transform: translateY(-2px); /* pequeño levantamiento al pasar mouse */
+    box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+.btn-atras:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Títulos */
+h1{
+    text-align: center;
+}
+h2 {
+    margin-bottom: 15px;
+    color: #3a7d44;
+}
+
+/* Contenedores */
+.div {
+    margin: 2%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+/* Formulario de cliente */
+#customer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#customer-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+#customer-form button {
+    padding: 12px;
+    background-color: #3a7d44;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+#customer-form button:hover {
+    background-color: #2f6335;
+}
+
+/* Resumen del carrito */
+.resumen-titulo{
+    text-align: center;
+}
+#cart-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 9%;
+}
+
+#cart-summary p {
+    font-weight: bold;
+    font-size: 20px;
+    display: inline-block;
+    width: 100%;
+
+}
+#cart-summary span {
+    font-weight: bold;
+    font-size: 20px;
+    color: #3a7d44;
+    text-align: right;
+    width: 100%;
+}
+.cart-item{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+.horizontal-line{
+    border-top: 1px solid #ccc;
+    margin: 10px 0;
+}
+
+
+
+/*-----ERRORES*/
+.input-error {
+    border: 2px solid red;
+}
+
+.error-message {
+    color: red;
+    font-size: 0.85rem;
+    margin-top: 4px;
+    display: block;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    div {
+        padding: 15px;
+    }
+
+    #customer-form input, #customer-form button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    #cart-summary p, #cart-summary span {
+        font-size: 14px;
+    }
+}
